@@ -12,7 +12,7 @@ export const profile = {
     github: "https://github.com/FelipFogaca",
     email: "felipefogaca04@gmail.com",
     whatsapp: "https://wa.me/5547999344451",
-    instagram: "https://instagram.com/felip",
+    instagram: "https://instagram.com/felip_fogaca",
   },
 };
 

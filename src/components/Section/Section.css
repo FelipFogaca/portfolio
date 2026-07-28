@@ -6,10 +6,6 @@
   border-top: 1px solid var(--color-border);
 }
 
-.section__eyebrow {
-  display: none;
-}
-
 .section__title {
   font-size: 1.9rem;
   color: var(--color-text-primary);

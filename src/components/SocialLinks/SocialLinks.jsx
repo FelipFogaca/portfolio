@@ -56,6 +56,8 @@ export default function SocialLinks({ social }) {
           {link.icon}
         </a>
       ))}
+     
     </div>
+    
   );
 }
