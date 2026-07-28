@@ -1,0 +1,31 @@
+:root {
+  /* Paleta -- azul marinho e preto */
+  --color-black: #04060b;
+  --color-navy-950: #070c1a;
+  --color-navy-900: #0b1226;
+  --color-navy-800: #101a33;
+  --color-navy-700: #172848;
+  --color-navy-600: #223a63;
+  --color-steel-500: #4d6fa3;
+  --color-steel-300: #8aa4cc;
+
+  --color-text-primary: #eef1f7;
+  --color-text-secondary: #9fadc7;
+  --color-text-muted: #6b7891;
+
+  --color-border: rgba(138, 164, 204, 0.18);
+  --color-border-strong: rgba(138, 164, 204, 0.35);
+
+  /* Tipografia */
+  --font-display: "Cormorant Garamond", "Georgia", serif;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+
+  /* Layout */
+  --nav-height: 64px;
+  --social-height: 56px;
+  --dock-height: calc(var(--nav-height) + var(--social-height));
+
+  --content-max-width: 720px;
+
+  --transition-base: 200ms ease;
+}

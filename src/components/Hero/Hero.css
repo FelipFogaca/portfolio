@@ -1,0 +1,124 @@
+.hero {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 96px 24px calc(var(--dock-height) + 48px);
+  gap: 22px;
+}
+
+.hero__frame {
+  position: relative;
+  width: 208px;
+  height: 208px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+}
+
+.hero__photo {
+  width: 168px;
+  height: 168px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+  background: var(--color-navy-800);
+}
+
+.hero__photo--placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 1px dashed var(--color-border-strong);
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  text-align: center;
+  padding: 12px;
+}
+
+.hero__photo--placeholder small {
+  font-size: 0.65rem;
+  opacity: 0.7;
+}
+
+/* Elemento de assinatura: moldura dupla com marcas, remetendo a um selo/carimbo oficial */
+.hero__ring {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero__ring--outer {
+  inset: 0;
+  border: 1px solid var(--color-border);
+}
+
+.hero__ring--outer::after {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border-strong);
+}
+
+.hero__ring--tick {
+  width: 5px;
+  height: 5px;
+  background: var(--color-steel-300);
+  border-radius: 1px;
+  transform: rotate(45deg);
+}
+
+.hero__ring--tick-top {
+  top: -2px;
+  left: 50%;
+  margin-left: -2.5px;
+}
+
+.hero__ring--tick-bottom {
+  bottom: -2px;
+  left: 50%;
+  margin-left: -2.5px;
+}
+
+.hero__ring--tick-left {
+  left: -2px;
+  top: 50%;
+  margin-top: -2.5px;
+}
+
+.hero__ring--tick-right {
+  right: -2px;
+  top: 50%;
+  margin-top: -2.5px;
+}
+
+.hero__name {
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  letter-spacing: 0.01em;
+  color: var(--color-text-primary);
+}
+
+.hero__role {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-steel-300);
+}
+
+.hero__bio {
+  max-width: var(--content-max-width);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--color-text-secondary);
+  font-weight: 400;
+}

@@ -1,0 +1,31 @@
+.section {
+  min-height: 60vh;
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: 96px 24px;
+  border-top: 1px solid var(--color-border);
+}
+
+.section__eyebrow {
+  display: none;
+}
+
+.section__title {
+  font-size: 1.9rem;
+  color: var(--color-text-primary);
+  margin-bottom: 20px;
+}
+
+.section__placeholder {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.section__placeholder code {
+  color: var(--color-steel-300);
+  font-family: var(--font-body);
+  background: var(--color-navy-800);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
