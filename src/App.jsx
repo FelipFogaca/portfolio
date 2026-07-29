@@ -144,7 +144,7 @@ export default function App() {
               de mercadorias, emissão de NF, embalagem, despacho e contato com clientes no momento de retirada. Em abril de 2024 recebi a oportunidade de evoluir na área assumindo o cargo de 
               assistente de logística, onde minhas principais tarefas foram a liberação de vendas, rastreamento, tratativa com transportadores e clientes. Consegui desempenhar um bom papel e evoluir
               até Assistente II, onde em Novembro de 2025 assumi o cargo de Analista de Logística, me tornando refência do setor, responsável pela negociação com parceiros logísticos, analista de desempenhos
-              operacionais, responsável por alinhamentos internos entre setores. Obs em janeiro de 2025 deixamos de ter coordenador e nos dirigiamos diretamente ao nosso gestor. 
+              operacionais, responsável por alinhamentos internos entre setores. 
             </li>
 
 
